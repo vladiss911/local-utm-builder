@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Локальный генератор UTM</title>
+<style>body{font:16px/1.6 system-ui;max-width:680px;margin:48px auto;padding:16px;background:#f2f7f8;color:#173335}h1{line-height:1.15}form{background:white;border:1px solid #d5e0df;border-radius:20px;padding:24px}label{display:block;margin:10px 0}input,textarea,button{box-sizing:border-box;width:100%;font:inherit;padding:10px;border:1px solid #aebfbe;border-radius:8px}button{background:#145e60;color:white;border:0;margin:12px 0;cursor:pointer}textarea{overflow-wrap:anywhere;min-height:100px}small{color:#486263}</style>
+<h1>Локальный генератор UTM</h1><p>Разметьте обычную ссылку, не отправляя введённые данные на сервер.</p>
+<form id="builder"><label>Исходный URL<input type="url" name="url" placeholder="https://example.com/guide?lang=ru#top" required></label>
+<label>Источник<input name="source" placeholder="newsletter" required></label><label>Канал<input name="medium" placeholder="email" required></label><label>Кампания<input name="campaign" placeholder="december_guide" required></label><label>Вариант (необязательно)<input name="content"></label><label>Ключевое слово (необязательно)<input name="term"></label>
+<button>Сформировать</button><label>Результат<textarea id="output" readonly></textarea></label><p role="status" id="status"></p><small>Не вставляйте персональные данные и партнёрские ссылки, используйте официальные генераторы для рекламной маркировки.</small></form>
+<script type="module">import {buildUrl} from './utm.mjs';document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const p=Object.fromEntries(new FormData(e.target));const status=document.querySelector('#status');try{document.querySelector('#output').value=buildUrl(p.url,p);status.textContent='Готово. Скопируйте результат.'}catch(err){document.querySelector('#output').value='';status.textContent=err.message}});</script>
+</html>
