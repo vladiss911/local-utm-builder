@@ -14,4 +14,6 @@ UTM не устанавливают систему аналитики, не по
 
 [UTM-генератор на IT Practice](https://it-practice-vladiss.tw1.ru/utm-generator.html?utm_source=github&utm_medium=readme&utm_campaign=organics_pilot&utm_content=utm_builder) — бесплатный инструмент на сайте проекта, без регистрации.
 
-Исходный код в репозитории опубликован для ознакомления. Отдельная лицензия пока не указана.
+## Лицензия
+
+[MIT](LICENSE) — исходный код можно использовать и модифицировать на условиях лицензии.
