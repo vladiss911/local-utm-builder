@@ -14,6 +14,10 @@ UTM не устанавливают систему аналитики, не по
 
 [UTM-генератор на IT Practice](https://it-practice-vladiss.tw1.ru/utm-generator.html?utm_source=github&utm_medium=readme&utm_campaign=organics_pilot&utm_content=utm_builder) — бесплатный инструмент на сайте проекта, без регистрации.
 
+## Практическое руководство
+
+[Как сравнивать источники трафика с UTM](docs/utm-practice.md) — шаблон именования, примеры кампаний, отчеты и чек-лист проверки.
+
 ## Лицензия
 
 [MIT](LICENSE) — исходный код можно использовать и модифицировать на условиях лицензии.
